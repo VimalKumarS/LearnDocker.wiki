@@ -84,19 +84,19 @@ docker swarm join-token manager
 docker swarm join-token worker
 
 docker node ls
-docker node promote <manager id>
+docker node promote <manager id>  
 
 Services
- Robustify large sacle production deployment
+ Robustify large sacle production deployment  
 
-docker serivce create --name psighr1 -p 8080:8080 --replicas 5 <nigelpoulton/pluralsight-docker-ci>
+docker serivce create --name psighr1 -p 8080:8080 --replicas 5 <nigelpoulton/pluralsight-docker-ci>  
 
-docker service ls
+docker service ls  
 
-docker service ps psight1
-docker serivce inspect
+docker service ps psight1  
+docker serivce inspect  
 
-Scalling node
+Scalling node  
 docker service scale psight1=7 
 
 
