@@ -61,11 +61,43 @@ docker stop $(docker ps -aq)
 
 remove container  
 docker rm $(docker ps -aq)  
-
+remove docker image  
 docker rmi $(docker images -q)  
 
 
+Swarm Mode theory
+ - its all about true native clustering
 
+A cluster = A swarm
+Enging in a swarm run in swarm mode
+manager nodes maintain the swarm 
+ H/A - recomended 3 or 5
+ only one is leader
+The Raft Consensus algorithm
+Worker node execute tasks 	
+Services - Declarative and scalalble
+tasks - assigned to worker
+
+docker swarm init --advertise-addr 172.31.12.161:2377 --listen-addr 172.31.12.161:2377
+
+docker swarm join-token manager
+docker swarm join-token worker
+
+docker node ls
+docker node promote <manager id>
+
+Services
+ Robustify large sacle production deployment
+
+docker serivce create --name psighr1 -p 8080:8080 --replicas 5 <nigelpoulton/pluralsight-docker-ci>
+
+docker service ls
+
+docker service ps psight1
+docker serivce inspect
+
+Scalling node
+docker service scale psight1=7 
 
 
 	
