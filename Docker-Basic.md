@@ -24,6 +24,15 @@ DOCKER
  Open source Apache licence 2
 
 Container - Lightweight / vendor neutral / platform neutral
+Docker command
+`docker version  `
+`docker info  `
+
+`docker run hello-world  `
+`docker ps # list the running  stopped container  `
+`docker ps -a  # list the history of running container  `
+`docker images # list all the downloaded images  `
+
 
 
 
